@@ -6,7 +6,7 @@ const oEmbed = require('../src')
 
 const { unsupportedUrls, supportedUrls } = require('./helpers/urls')
 
-const GOT_OPTS = { retry: 0 }
+const GOT_OPTS = { retry: { limit: 0 } }
 
 supportedUrls.forEach(([url, opts]) => {
   test(url, async t => {

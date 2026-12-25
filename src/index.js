@@ -1,7 +1,7 @@
 'use strict'
 
 const { URL } = require('url')
-const got = require('@kikobeats/got')
+const got = require('got').default
 
 const findProvider = require('./find-provider')
 
