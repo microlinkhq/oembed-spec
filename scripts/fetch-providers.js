@@ -4,12 +4,10 @@ const PROVIDERS_URL = 'https://oembed.com/providers.json'
 
 const { writeFile } = require('fs/promises')
 const path = require('path')
-const got = require('got').default
 
+const fetch = require('./fetch')
 const normalizeProviders = require('./normalize')
 const tokenize = require('../src/tokenize')
-
-const fetch = url => got(url).json()
 
 // Implement a simple 'counter' abstraction over an instance of `Map`. This
 // allows to implement our histogram building logic in a nicer way (see below).
