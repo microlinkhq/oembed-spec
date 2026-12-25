@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## 2.0.0 (2026-12-25)
+
+
+### ⚠ BREAKING CHANGES
+
+* needs Node.js 22.12 or later, and `gotOpts` follows got 16.
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>
+
+### Features
+
+* move to got 16 ([#56](https://github.com/microlinkhq/oembed-spec/issues/56)) ([6f05072](https://github.com/microlinkhq/oembed-spec/commit/6f05072589b64a209b43604a63a2a3bb92f96b08))
+
 ### 1.4.34 (2026-12-21)
 
 ### 1.4.33 (2026-12-14)
