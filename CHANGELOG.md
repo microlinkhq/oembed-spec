@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### 2.0.1 (2026-12-26)
+
+
+### Bug Fixes
+
+* **providers:** embed Facebook watch and reel URLs ([#57](https://github.com/microlinkhq/oembed-spec/issues/57)) ([f70748a](https://github.com/microlinkhq/oembed-spec/commit/f70748a04671148c1504a6e151ad4061a8981e36))
+
 ## 2.0.0 (2026-12-25)
 
 

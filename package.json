@@ -2,7 +2,7 @@
   "name": "oembed-spec",
   "description": "Parser and helpers for the oEmbed specification — validate and normalize provider responses.",
   "homepage": "https://github.com/microlinkhq/oembed-spec",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "types": "src/index.d.ts",
   "main": "src/index.js",
   "author": {
