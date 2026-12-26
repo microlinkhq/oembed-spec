@@ -42,3 +42,8 @@ test('a wildcard that stands for nothing', t => {
   const url = 'https://bondbyisin.com/swap-curves'
   t.is(findProvider(url).name, 'BondByIsin')
 })
+
+test('a value that starts with a question mark', t => {
+  const url = 'http://mathembed.com/latex?inputtext=?'
+  t.is(findProvider(url).name, 'MathEmbed')
+})
