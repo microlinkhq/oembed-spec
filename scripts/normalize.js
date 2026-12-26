@@ -2,15 +2,24 @@
 
 const { getDomainWithoutSuffix } = require('tldts')
 
-// Schemes the endpoint embeds that https://oembed.com/providers.json leaves out.
-const MISSING_SCHEMES = {
-  'https://graph.facebook.com/v16.0/oembed_video': [
-    'https://www.facebook.com/watch?*v=*',
-    'https://www.facebook.com/watch/?*v=*',
-    'https://www.facebook.com/watch/live/?*v=*',
-    'https://www.facebook.com/reel/*'
-  ]
-}
+const RE_FACEBOOK_VIDEO_ENDPOINT =
+  /^https:\/\/graph\.facebook\.com\/v[\d.]+\/oembed_video$/
+
+const withNumericId = prefix =>
+  [...'123456789'].map(digit => `${prefix}${digit}*`)
+
+// Embedded by the endpoint, but not listed at https://oembed.com/providers.json.
+// Without a video id the endpoint answers 200 with an empty player.
+const FACEBOOK_VIDEO_SCHEMES = [
+  'https://www.facebook.com/watch?v=',
+  'https://www.facebook.com/watch?*&v=',
+  'https://www.facebook.com/watch/?v=',
+  'https://www.facebook.com/watch/?*&v=',
+  'https://www.facebook.com/reel/'
+].flatMap(withNumericId)
+
+const missingSchemes = oembedUrl =>
+  RE_FACEBOOK_VIDEO_ENDPOINT.test(oembedUrl) ? FACEBOOK_VIDEO_SCHEMES : []
 
 module.exports = providers =>
   providers.reduce((acc, item) => {
@@ -20,8 +29,8 @@ module.exports = providers =>
       const { schemes = [], url: oembedUrl } = endpoint
 
       acc.push({
-        schemes: [...schemes, ...(MISSING_SCHEMES[oembedUrl] ?? [])].map(
-          scheme => scheme.toLowerCase().split(/[*]/g)
+        schemes: [...schemes, ...missingSchemes(oembedUrl)].map(scheme =>
+          scheme.toLowerCase().split(/[*]/g)
         ),
         name,
         url,
