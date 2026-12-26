@@ -18,6 +18,7 @@ const ENDPOINTS = {
     'https://facebook.com/watch/?v=10153231379946729'
   ],
   oembed_page: [
+    'https://www.facebook.com/',
     'https://www.facebook.com/facebook',
     'https://www.facebook.com/watch/',
     'https://www.facebook.com/watch/?v=',
