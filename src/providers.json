@@ -2230,6 +2230,25 @@
         [
           "https://www.facebook.com/video.php?v=",
           ""
+        ],
+        [
+          "https://www.facebook.com/watch?",
+          "v=",
+          ""
+        ],
+        [
+          "https://www.facebook.com/watch/?",
+          "v=",
+          ""
+        ],
+        [
+          "https://www.facebook.com/watch/live/?",
+          "v=",
+          ""
+        ],
+        [
+          "https://www.facebook.com/reel/",
+          ""
         ]
       ],
       "name": "Facebook",
@@ -8991,6 +9010,13 @@
     "php": [
       117
     ],
+    "live": [
+      117
+    ],
+    "reel": [
+      117,
+      181
+    ],
     "oembed_video": [
       117
     ],
@@ -9360,9 +9386,6 @@
       181
     ],
     "instagr": [
-      181
-    ],
-    "reel": [
       181
     ],
     "instagram_oembed": [
