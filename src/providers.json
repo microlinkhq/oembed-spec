@@ -2232,201 +2232,25 @@
           ""
         ],
         [
-          "https://www.facebook.com/watch?v=1",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch?v=2",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch?v=3",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch?v=4",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch?v=5",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch?v=6",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch?v=7",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch?v=8",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch?v=9",
+          "https://www.facebook.com/watch?v=",
           ""
         ],
         [
           "https://www.facebook.com/watch?",
-          "&v=1",
+          "&v=",
           ""
         ],
         [
-          "https://www.facebook.com/watch?",
-          "&v=2",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch?",
-          "&v=3",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch?",
-          "&v=4",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch?",
-          "&v=5",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch?",
-          "&v=6",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch?",
-          "&v=7",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch?",
-          "&v=8",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch?",
-          "&v=9",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch/?v=1",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch/?v=2",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch/?v=3",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch/?v=4",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch/?v=5",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch/?v=6",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch/?v=7",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch/?v=8",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch/?v=9",
+          "https://www.facebook.com/watch/?v=",
           ""
         ],
         [
           "https://www.facebook.com/watch/?",
-          "&v=1",
+          "&v=",
           ""
         ],
         [
-          "https://www.facebook.com/watch/?",
-          "&v=2",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch/?",
-          "&v=3",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch/?",
-          "&v=4",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch/?",
-          "&v=5",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch/?",
-          "&v=6",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch/?",
-          "&v=7",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch/?",
-          "&v=8",
-          ""
-        ],
-        [
-          "https://www.facebook.com/watch/?",
-          "&v=9",
-          ""
-        ],
-        [
-          "https://www.facebook.com/reel/1",
-          ""
-        ],
-        [
-          "https://www.facebook.com/reel/2",
-          ""
-        ],
-        [
-          "https://www.facebook.com/reel/3",
-          ""
-        ],
-        [
-          "https://www.facebook.com/reel/4",
-          ""
-        ],
-        [
-          "https://www.facebook.com/reel/5",
-          ""
-        ],
-        [
-          "https://www.facebook.com/reel/6",
-          ""
-        ],
-        [
-          "https://www.facebook.com/reel/7",
-          ""
-        ],
-        [
-          "https://www.facebook.com/reel/8",
-          ""
-        ],
-        [
-          "https://www.facebook.com/reel/9",
+          "https://www.facebook.com/reel/",
           ""
         ]
       ],
@@ -8440,33 +8264,8 @@
     }
   ],
   "index": {
-    "1": [
-      117
-    ],
     "2": [
-      117,
       325
-    ],
-    "3": [
-      117
-    ],
-    "4": [
-      117
-    ],
-    "5": [
-      117
-    ],
-    "6": [
-      117
-    ],
-    "7": [
-      117
-    ],
-    "8": [
-      117
-    ],
-    "9": [
-      117
     ],
     "23": [
       2
@@ -9214,6 +9013,10 @@
     "php": [
       117
     ],
+    "reel": [
+      117,
+      181
+    ],
     "oembed_video": [
       117
     ],
@@ -9583,9 +9386,6 @@
       181
     ],
     "instagr": [
-      181
-    ],
-    "reel": [
       181
     ],
     "instagram_oembed": [

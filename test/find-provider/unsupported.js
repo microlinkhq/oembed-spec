@@ -11,3 +11,7 @@ unsupportedUrls.forEach((url, index) => {
     t.true(findProvider(url) === undefined)
   })
 })
+
+test('a reel without an id', t => {
+  t.is(findProvider('https://www.instagram.com/reel/'), undefined)
+})
