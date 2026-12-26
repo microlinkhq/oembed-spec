@@ -9,8 +9,10 @@ const RE_NORMALIZE_URL = /^\/\/|^https?:\/\/(?:www\.)?/
 
 const RE_BEFORE_ID = /(?:=|\/reel\/)$/
 
+const RE_NO_ID = /^(?:$|[?&#])/
+
 const isMissingId = (url, index) =>
-  index === url.length && RE_BEFORE_ID.test(url)
+  RE_NO_ID.test(url.slice(index)) && RE_BEFORE_ID.test(url.slice(0, index))
 
 const matchSchemes = (url, schemes) => {
   for (let i = 0; i < schemes.length; i += 1) {
