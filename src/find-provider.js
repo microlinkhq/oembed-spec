@@ -7,6 +7,13 @@ const tokenize = require('./tokenize')
 
 const RE_NORMALIZE_URL = /^\/\/|^https?:\/\/(?:www\.)?/
 
+const RE_MISSING_ID = /(?<==)(?:$|[&#])|(?<=\/reel\/)(?:$|[?#])/y
+
+const isMissingId = (url, index) => {
+  RE_MISSING_ID.lastIndex = index
+  return RE_MISSING_ID.test(url)
+}
+
 const matchSchemes = (url, schemes) => {
   for (let i = 0; i < schemes.length; i += 1) {
     const scheme = schemes[i]
@@ -41,7 +48,7 @@ const matchSchemes = (url, schemes) => {
       index += scheme[j].length
     }
 
-    if (index !== -1) {
+    if (index !== -1 && !isMissingId(url, index)) {
       return true
     }
   }

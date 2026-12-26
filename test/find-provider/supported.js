@@ -32,3 +32,18 @@ test('case insensitive', t => {
   const url = 'https://Youtu.BE/I8u2NdWuaYs'
   t.true(findProvider(url) !== undefined)
 })
+
+test('an id that ends with an equals sign', t => {
+  const url = 'https://www.facebook.com/video.php?v=abc='
+  t.true(findProvider(url).oembedUrl.endsWith('/oembed_video'))
+})
+
+test('a wildcard that stands for nothing', t => {
+  const url = 'https://bondbyisin.com/swap-curves'
+  t.is(findProvider(url).name, 'BondByIsin')
+})
+
+test('a value that starts with a question mark', t => {
+  const url = 'http://mathembed.com/latex?inputtext=?'
+  t.is(findProvider(url).name, 'MathEmbed')
+})
